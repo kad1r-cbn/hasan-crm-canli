@@ -209,7 +209,7 @@ export default function YeniServisKaydi() {
                 <label className="block text-sm font-bold text-slate-700 mb-1">Teknisyen</label>
                 <select value={technician} onChange={(e) => setTechnician(e.target.value)} className="p-3 border border-slate-300 rounded-lg outline-none focus:ring-2 focus:ring-cyan-500 bg-white">
                   <option value="Hasan Yılmaz">Hasan Yılmaz</option>
-                  <option value="Orhan Orak">Emre Akçay</option>
+                  <option value="Emre Akçay">Emre Akçay</option>
                 </select>
               </div>
 

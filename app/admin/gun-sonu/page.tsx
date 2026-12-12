@@ -258,7 +258,7 @@ export default function GunSonuPage() {
                         <span className="block text-lg font-extrabold text-emerald-600 mt-1">{pay} ₺</span>
                       </div>
                       <div className="text-center p-3 bg-white rounded-lg shadow-sm">
-                        <span className="block text-xs font-bold text-slate-500 uppercase">Orhan'ın Payı</span>
+                        <span className="block text-xs font-bold text-slate-500 uppercase">Emre'nin Payı</span>
                         <span className="block text-lg font-extrabold text-emerald-600 mt-1">{pay} ₺</span>
                       </div>
                     </div>
